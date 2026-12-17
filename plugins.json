@@ -10,9 +10,9 @@
     {
       "id": "f4l-artio-helper",
       "name": "F4L Artio Helper",
-      "version": "1.4.1",
-      "file": "release/f4l-artio-helper-1.4.1.jar",
-      "sha256": "4d9c5e50a07526a4c043d4507ada1fc0beb4460626129b2e7a28b2f046451f0c"
+      "version": "1.4.2",
+      "file": "release/f4l-artio-helper-1.4.2.jar",
+      "sha256": "fd21b530b38953eb27c7ca81ebf0865afd9f401ad5e13d0498dd5918cd8166d6"
     },
     {
       "id": "f4l-dialogue-helper",
