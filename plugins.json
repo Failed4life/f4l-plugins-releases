@@ -17,13 +17,6 @@
     {
       "id": "f4l-dialogue-helper",
       "name": "Dialogue Helper",
-      "version": "1.3.13",
-      "file": "release/f4l-dialogue-helper-1.3.13.jar",
-      "sha256": "f0de4c57cde041235a8b7022bac5f3f4a05dbfb0496369df1b2a3393351ad49c"
-    },
-    {
-      "id": "f4l-dialogue-helper",
-      "name": "Dialogue Helper",
       "version": "1.3.14",
       "file": "release/f4l-dialogue-helper-1.3.14.jar",
       "sha256": "ad086f214a316a1572c5c7193f2084c8117bea989c9cfedd2e98ce7dfeda472a"
